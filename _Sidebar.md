@@ -1,34 +1,35 @@
 #[Home](Home)
-#[End User Manual#
->##About STARS  
->##How to Navigate 
->##Main Menu Page  
->##Student Search Page  
->##Student Details Page
->##Release Notes 
-#Developer Manual
->##Relationship Diagram  
->##Code Conventions(Commenting, Code Style)  
->##Repository Conventions(System Builds, Check-Ins, Branching)  
->##Program  
->##User Interface  
->>###PageManager  
->>###Page  
->>###SearchPage  
->>###StudentSearchPage  
->>###CourseSearchPage  
->>###ViewStudentPage  
- 
->##Business Objects  
->>###Student  
->>###Course  
->>###EnrolledCourse  
+#[End User Manual](End-User-Manual)
+>##[About STARS](About-STARS)  
+>##[How to Navigate](How-to-Navigate)  
+>##[Main Menu](Main-Menu)  
+>##[Student Search](Student-Search)  
+>##[Student Details](Student-Details)
+>##[Release Notes](Release-Notes) 
 
->##Data Access Layer  
->>###StudentArgs  
->>###CourseArgs  
->>###ObjectCache 
+#[Developer Manual](Developer-Manual)
+>##[Relationship Diagram](Relationship-Diagram)
+>##[Code Conventions(Commenting, Code Style)](Code-Conventions)  
+>##[Repository Conventions(System Builds, Check-Ins, Branching)](Repository-Conventions) 
+>##[Program](Program)  
+>##[User Interface](User-Interface)  
+>>###[PageManager](Page-Manager)  
+>>###[Page](Page)  
+>>###[SearchPage](SearchPage)  
+>>###[StudentSearchPage](StudentSearchPage)  
+>>###[CourseSearchPage](CourseSearchPage)  
+>>###[ViewStudentPage](ViewStudentPage)  
  
->##Resource Files  
->>###students.json  
->>###courses.json  
+>##[Business Objects](BusinessObject)  
+>>###[Student](Student)  
+>>###[Course](Course)  
+>>###[EnrolledCourse](EnrolledStudent)  
+
+>##[Data Access Layer](Data-Access-Layer)  
+>>###[StudentArgs](StudentArgs)  
+>>###[CourseArgs](CourseArgs) 
+>>###[ObjectCache](ObjectCache)  
+
+>##[Resource Files](Resource-Files)  
+>>###[students json](Students-Json)  
+>>###[courses json](courses-Json)  
