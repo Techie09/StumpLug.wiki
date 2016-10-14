@@ -1,4 +1,4 @@
-#[Home]()
+#[Home](#)
 #End User Manual#
 >##About STARS  
 >##How to Navigate 
