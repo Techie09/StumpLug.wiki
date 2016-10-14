@@ -1,7 +1,7 @@
 Welcome to the StumpLug wiki!
 
 #End User Manual#
->##About STARS  
+>##[About STARS](About-STARS)  
 >##How to Navigate  
 >##Main Menu Page  
 >##Student Search Page  
