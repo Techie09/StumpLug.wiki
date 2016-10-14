@@ -1,4 +1,4 @@
-#[Home](https://github.com/Techie09/StumpLug/wiki)
+#[Home](Home)
 #[End User Manual#
 >##About STARS  
 >##How to Navigate 
