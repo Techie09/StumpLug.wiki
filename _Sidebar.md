@@ -9,8 +9,8 @@
 
 #[Developer Manual](Developer-Manual)
 >##[Relationship Diagram](Relationship-Diagram)
->##[Code Conventions(Commenting, Code Style)](Code-Conventions)  
->##[Repository Conventions(System Builds, Check-Ins, Branching)](Repository-Conventions) 
+>##[Code Conventions](Code-Conventions)  
+>##[Repo Conventions](Repository-Conventions) 
 >##[Program](Program)  
 >##[User Interface](User-Interface)  
 >>###[PageManager](Page-Manager)  
