@@ -1,15 +1,7 @@
+#[Home]()
 #End User Manual#
 >##About STARS  
->##How to Navigate  
-
-Pressing the following keys will navigate the user throughout the program:
-ALT S - User will be brought to the search student page.
-
-ALT X - User will be brought to an exit page asking if they would like to exit, they simply need to select y if they wish to exit pressing n will bring them to their previous page.
-
-ALT A - After the user has searched for a student they can search again using this command.
-
-
+>##How to Navigate 
 >##Main Menu Page  
 >##Student Search Page  
 >##Student Details Page
