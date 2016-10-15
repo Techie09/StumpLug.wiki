@@ -1,1 +1,1 @@
-needs content
+The Student Academic Record Service, aptly nicknamed STARS, is an application designed  to view student records. The student record contains a variety of information including courses taken, grades, semesters and years attended.
