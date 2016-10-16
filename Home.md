@@ -13,7 +13,7 @@ Welcome to the StumpLug wiki!
 >##[Code Conventions(Commenting, Code Style)](Code-Conventions)  
 >##[Repository Conventions(System Builds, Check-Ins, Branching)](Repository-Conventions) 
 >##[Program](Program)  
->##[User Interface](User-Interface)  
+>##[User Interface](User-Interface-Layer)  
 >>###[PageManager](Page-Manager)  
 >>###[Page](Page)  
 >>###[SearchPage](SearchPage)  
@@ -21,7 +21,7 @@ Welcome to the StumpLug wiki!
 >>###[CourseSearchPage](CourseSearchPage)  
 >>###[ViewStudentPage](ViewStudentPage)  
  
->##[Business Objects](BusinessObject)  
+>##[Business Objects](Business-Object-Layer)  
 >>###[Student](Student)  
 >>###[Course](Course)  
 >>###[EnrolledCourse](EnrolledStudent)  
