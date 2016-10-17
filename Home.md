@@ -24,7 +24,7 @@ Welcome to the StumpLug wiki!
 >##[Business Objects](Business-Object-Layer)  
 >>###[Student](Student)  
 >>###[Course](Course)  
->>###[EnrolledCourse](EnrolledStudent)  
+>>###[EnrolledCourse](EnrolledCourse)  
 
 >##[Data Access Layer](Data-Access-Layer)  
 >>###[StudentArgs](StudentArgs)  
