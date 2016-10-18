@@ -1,7 +1,7 @@
 
-**Namespace:**
+**Namespace:** StumpLugApp.Bus
 
-**Assembly:**
+**Assembly:** STARS.exe
 
 ---
 ##Inheritance Hierarchy
