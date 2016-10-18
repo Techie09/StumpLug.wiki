@@ -27,7 +27,7 @@ System.Object
 ##Methods
 |Name|Return Type|Description|
 |---|---|---|
-| | | | 
+| public Course() |  | Initializes a <see cref="Course"/> using the <see cref="Course.Deserializer(CourseArgs)" | 
 
 ---
 ##Enums
