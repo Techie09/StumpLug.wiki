@@ -4,8 +4,8 @@
 ---
 Description goes here
 
-Namespace:
-Assembly:
+**Namespace:**  
+**Assembly:**  
 
 ---
 ##Inheritance Hierarchy
