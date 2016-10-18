@@ -54,7 +54,7 @@ System.Object
 |public static SearchCourseGeneral| string | Takes a list of courses and returns a list in which all courses have a name, id, or number that contains the search string.|
 
 ##Enums
-##Name of Enum
+##CourseType
 Description: Descibes the course types available
 
 |Name|Description|
