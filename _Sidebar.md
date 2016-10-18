@@ -1,4 +1,6 @@
 #[Home](Home)
+
+---
 #[End User Manual](End-User-Manual)
 >##[About STARS](About-STARS)  
 >##[How to Navigate](How-to-Navigate)  
@@ -7,29 +9,9 @@
 >##[Student Details](Student-Details)
 >##[Release Notes](Release-Notes) 
 
-#[Developer Manual](Developer-Manual)
->##[Relationship Diagram](Relationship-Diagram)
->##[Code Conventions](Code-Conventions)  
->##[Repo Conventions](Repository-Conventions) 
->##[Program](Program)  
+---
+#[Developer Manual](Developer-Manual)  
 >##[User Interface](User-Interface-Layer)  
->>###[PageManager](Page-Manager)  
->>###[Page](Page)  
->>###[SearchPage](SearchPage)  
->>###[StudentSearchPage](StudentSearchPage)  
->>###[CourseSearchPage](CourseSearchPage)  
->>###[ViewStudentPage](ViewStudentPage)  
- 
 >##[Business Objects](Business-Object-Layer)  
->>###[Student](Student)  
->>###[Course](Course)  
->>###[EnrolledCourse](EnrolledCourse)  
-
 >##[Data Access Layer](Data-Access-Layer)  
->>###[StudentArgs](StudentArgs)  
->>###[CourseArgs](CourseArgs) 
->>###[ObjectCache](ObjectCache)  
-
 >##[Resource Files](Resource-Files)  
->>###[students json](Students-Json)  
->>###[courses json](courses-Json)  
