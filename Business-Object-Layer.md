@@ -1,3 +1,4 @@
+**Quick Navigation**  
 [Home](home) >> [Developer Manual](Developer-Manual) >> [Business Objects](Business-Object-Layer)
 
 ---
