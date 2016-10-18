@@ -1,3 +1,7 @@
+**Quick Navigation**  
+[Home](home) >> [Developer Manual](Developer-Manual)
+
+---
 >##[Relationship Diagram](Relationship-Diagram)
 >##[Code Conventions](Code-Conventions)  
 >##[Repo Conventions](Repository-Conventions) 
