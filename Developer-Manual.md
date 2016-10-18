@@ -2,25 +2,7 @@
 >##[Code Conventions](Code-Conventions)  
 >##[Repo Conventions](Repository-Conventions) 
 >##[Program](Program)  
-
->#[User Interface](User-Interface-Layer)  
->>##[PageManager](Page-Manager)  
->>##[Page](Page)  
->>##[SearchPage](SearchPage)  
->>##[StudentSearchPage](StudentSearchPage)  
->>##[CourseSearchPage](CourseSearchPage)  
->>##[ViewStudentPage](ViewStudentPage)  
- 
->#[Business Objects](Business-Object-Layer)  
->>##[Student](Student)  
->>##[Course](Course)  
->>##[EnrolledCourse](EnrolledCourse)  
-
+>#[User Interface](User-Interface-Layer) 
+>#[Business Objects](Business-Object-Layer)
 >#[Data Access Layer](Data-Access-Layer)  
->>##[StudentArgs](StudentArgs)  
->>##[CourseArgs](CourseArgs) 
->>##[ObjectCache](ObjectCache)  
-
->#[Resource Files](Resource-Files)  
->>##[students json](Students-Json)  
->>##[courses json](courses-Json)  
+>#[Resource Files](Resource-Files)   
