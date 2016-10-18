@@ -11,7 +11,7 @@
 >>##[CourseSearchPage](CourseSearchPage)  
 >>##[ViewStudentPage](ViewStudentPage)  
  
->#[Business Objects](BusinessObject)  
+>#[Business Objects](Business-Object-Layer)  
 >>##[Student](Student)  
 >>##[Course](Course)  
 >>##[EnrolledCourse](EnrolledCourse)  
