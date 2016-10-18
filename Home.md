@@ -13,9 +13,8 @@ Welcome to the StumpLug wiki!
 >##[Code Conventions(Commenting, Code Style)](Code-Conventions)  
 >##[Repository Conventions(System Builds, Check-Ins, Branching)](Repository-Conventions) 
 >##[Program](Program)  
+---
 >##[User Interface](User-Interface-Layer) 
 >##[Business Objects](Business-Object-Layer)
 >##[Data Access Layer](Data-Access-Layer)
 >##[Resource Files](Resource-Files)  
->>###[students json](Students-Json)  
->>###[courses json](courses-Json)  
