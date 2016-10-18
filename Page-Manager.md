@@ -1,4 +1,4 @@
-[Home](home) >> [Developer Manual](Developer-Manual) >> [Business Objects](Business-Object-Layer) >> [Page Manager](Page-Manager)
+[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [Page Manager](Page-Manager)
 
 ---
 Represents the controller used to Navigate [Page](Page) Objects
