@@ -4,7 +4,7 @@
 ---
 Description goes here
 
-**Namespace:**
+**Namespace:**  
 **Assembly:**
 
 ---
