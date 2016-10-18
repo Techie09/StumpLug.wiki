@@ -27,13 +27,38 @@ System.Object
 ##Methods
 |Name|Return Type|Description|
 |---|---|---|
-| public Course() |  | Initializes a <see cref="Course"/> using the <see cref="Course.Deserializer(CourseArgs)" | 
+| public Course() |  | Initializes a Course using the CourseArgs Method" | 
+| public Deserializer(CourseArgs data) | void | Copies CourseArgs data into a Course Object |
+| public override ToString() | string | Returns the Course |
+---
+##Search Methods
+|Name|Return Type|Description|
+|---|---|---|
+|public static Course() GetCourseById(string idFind)| string | Returns Course with specific matching id |
+---
+##Syntax
+`public class Courses`
+
 
 ---
+##Methods
+|Name|Return Type|Description|
+|---|---|---|
+|public Courses(list<CourseArgs>args)| List | Initializes courses using a list of courseargs objects |
+|public override string ToString() | string | returns string "Courses" |
+
+---
+##Search Methods
+|Name|Return Type|Description|
+|---|---|---|
+|public static SearchCourseGeneral| string | Takes a list of courses and returns a list in which all courses have a name, id, or number that contains the search string.|
+
 ##Enums
 ##Name of Enum
-Description:
+Description: Descibes the course types available
 
 |Name|Description|
 |---|---|
-| | |
+| Core | Core |
+| Gen_ED | General Education |
+| ELECTIVE | Elective |
