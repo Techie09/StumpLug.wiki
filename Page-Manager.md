@@ -1,3 +1,4 @@
+**Quick Navigation**  
 [Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [Page Manager](Page-Manager)
 
 ---
