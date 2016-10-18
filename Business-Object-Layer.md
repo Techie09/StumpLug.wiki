@@ -1,1 +1,3 @@
-needs content
+>##[Student](Student)  
+>##[Course](Course)  
+>##[EnrolledCourse](EnrolledCourse)  
