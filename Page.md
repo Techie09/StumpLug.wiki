@@ -1,3 +1,8 @@
+**Quick Navigation**  
+[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [Page](Page)
+
+---
+Description goes here
 
 Namespace:
 Assembly:
