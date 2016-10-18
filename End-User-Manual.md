@@ -1,4 +1,4 @@
-#[End User Manual](End-User-Manual)
+
 >##[About STARS](About-STARS) Learn about the STARS application Design.
 >##[How to Navigate](How-to-Navigate) Learn how to navigate within STARS
 >##[Main Menu](Main-Menu) The Hub for all your STARS needs
