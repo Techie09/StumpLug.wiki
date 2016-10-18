@@ -1,5 +1,5 @@
 **Quick Navigation**  
-[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer)
+[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [SearchPage](SearchPage)
 
 ---
 Description goes here
