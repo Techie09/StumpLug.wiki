@@ -6,11 +6,11 @@
 ---
 ##Inheritance Hierarchy
 System.Object
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.Bus.Course
 
 ---
 ##Syntax
-``
+`public partial class Course`
 
 ---
 ##Properties
