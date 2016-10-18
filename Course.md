@@ -51,7 +51,7 @@ System.Object
 ##Search Methods
 |Name|Return Type|Description|
 |---|---|---|
-|public static SearchCourseGeneral| string | Takes a list of courses and returns a list in which all courses have a name, id, or number that contains the search string.|
+|public static SearchCourseGeneral()| string | Takes a list of courses and returns a list in which all courses have a name, id, or number that contains the search string.|
 
 ##Enums
 ##CourseType
