@@ -1,3 +1,4 @@
+[Home](home) >> [Developer Manual](Developer-Manual) >> [Business Objects](Business-Object-Layer) >> [Page Manager](Page-Manager)
 Represents the controller used to Navigate [Page](Page) Objects
 
 **Namespace:** StumpLug.UI  
