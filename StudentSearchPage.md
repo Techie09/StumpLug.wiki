@@ -2,7 +2,8 @@
 Namespace: StumpLugApp.UI  
 Assembly: STARS.exe
  
----
+---  
+Represents a Student Search Page
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.UI.SearchStudentPage 
