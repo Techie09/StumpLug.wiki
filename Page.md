@@ -37,10 +37,3 @@ public virtual void NavigateTo() | bool | Navigate away from the Page using this
 | public virtual InputArgs | args | virtal HandleInput processes the input in a default manner by reading Key Presses and returns InputArgs |
 | public virtual bool OnClose() | bool | virtual OnClose that runs when the Page is being closed. can return false to prevent closing |
 ---
-##Enums
-##Name of Enum
-Description:
-
-|Name|Description|
-|---|---|
-| | |
