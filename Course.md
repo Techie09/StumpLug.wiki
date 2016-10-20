@@ -3,7 +3,8 @@
 
 **Assembly:** STARS.exe
 
----
+---  
+Represents a Course that can be taken
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   StumpLugApp.Bus.Course
