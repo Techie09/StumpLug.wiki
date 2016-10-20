@@ -1,5 +1,5 @@
 
-Namespace: StumpLugApp.UI
+Namespace: StumpLugApp.UI  
 Assembly: STARS.exe
  
 ---
