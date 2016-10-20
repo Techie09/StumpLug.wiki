@@ -5,7 +5,7 @@
 
 ---
 ##Inheritance Hierarchy
-System.Object
+System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   StumpLugApp.Bus.Course
 
 ---
