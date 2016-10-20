@@ -2,7 +2,8 @@
 Namespace:StumpLugApp.Bus
 Assembly: STARS.exe
 
----
+---  
+Represents a Course a Student is Enrolled in
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.Bus.EnrolledCourse
