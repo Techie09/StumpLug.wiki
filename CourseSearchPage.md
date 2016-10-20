@@ -1,33 +1,26 @@
-
-Namespace:
-Assembly:
+Represents Course Search  
+Namespace:StumpLugApp.UI  
+Assembly:STARS.exe
 
 ---
 ##Inheritance Hierarchy
-System.Object
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+System.Object  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.UI.SearchCoursePage
 
 ---
 ##Syntax
-``
+`class SearchCoursePage : SearchPage`
 
 ---
 ##Properties
 |Name|Type|Description|
 |---|---|---|
-| | | | 
+| Private const string columnFormat | string | | 
 
 ---
 ##Methods
 |Name|Return Type|Description|
 |---|---|---|
-| | | | 
-
+| public override void OnLoad() | void | override of OnLoad to set page title and content | 
+| public override void DisplayResults() | void | override Display Results to show Course information found |
 ---
-##Enums
-##Name of Enum
-Description:
-
-|Name|Description|
-|---|---|
-| | |
