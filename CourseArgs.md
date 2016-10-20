@@ -1,6 +1,6 @@
-
+Represents enrolled course data retrieved from file
 Namespace: StumpLugApp.Data  
-Assembly:STARS.exe
+Assembly: STARS.exe
 
 ---
 ##Inheritance Hierarchy
