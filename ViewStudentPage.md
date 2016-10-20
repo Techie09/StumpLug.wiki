@@ -1,33 +1,26 @@
-
-Namespace:
-Assembly:
+Represents a detailed view of a student  
+Namespace: StumpLugApp.UI  
+Assembly: STARS.exe
 
 ---
 ##Inheritance Hierarchy
-System.Object
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+System.Object  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.UI.ViewStudentPage 
 
 ---
 ##Syntax
-``
+`public class ViewStudentPage : Page`
 
 ---
 ##Properties
 |Name|Type|Description|
 |---|---|---|
-| | | | 
+| student | Student | represents a student to display | 
 
 ---
 ##Methods
 |Name|Return Type|Description|
 |---|---|---|
-| | | | 
+| public override void OnLoad() | void | override of OnLoad to build detailed display content | 
 
 ---
-##Enums
-##Name of Enum
-Description:
-
-|Name|Description|
-|---|---|
-| | |
