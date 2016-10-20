@@ -2,7 +2,7 @@
 [Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [SearchPage](SearchPage)
 
 ---
-Description goes here
+Represents the base functionality for Search Pages
 
 **Namespace:** StumpLugApp.UI  
 **Assembly:** STARS.exe
