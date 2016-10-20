@@ -1,4 +1,4 @@
-Represents enrolled course data retrieved from file
+Represents enrolled course data retrieved from file  
 Namespace: StumpLugApp.Data  
 Assembly: STARS.exe
 
