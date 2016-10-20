@@ -2,7 +2,8 @@ Represents a detailed view of a student
 Namespace: StumpLugApp.UI  
 Assembly: STARS.exe
 
----
+---  
+represents a detailed view of a student
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.UI.ViewStudentPage 
