@@ -2,7 +2,8 @@ Represents Course Search
 Namespace:StumpLugApp.UI  
 Assembly:STARS.exe
 
----
+---  
+represents Course Search
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.UI.SearchCoursePage
