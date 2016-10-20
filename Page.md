@@ -2,7 +2,7 @@
 [Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [Page](Page)
 
 ---
-Description goes here
+Represents a page to be displayed
 
 **Namespace:**  StumpLugApp.UI  
 **Assembly:**   STARS.exe
