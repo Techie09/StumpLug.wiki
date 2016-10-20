@@ -16,7 +16,7 @@ System.Object
 ##Methods
 |Name|Return Type|Description|
 |---|---|---|
-| public static CourseRootList | List | Returns an unviltered List of CourseArgs from file | 
+| public static CourseRootList | List | Returns an unfiltered List of CourseArgs from file | 
 | public static StudentRootList | List | Returns and unfiltered List of StudentArgs from file |
 
 ---
