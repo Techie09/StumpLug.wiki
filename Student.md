@@ -2,7 +2,8 @@
 Namespace: StumpLugApp.Bus  
 Assembly: STARS.exe
 
----
+---  
+Represents a Student within the application
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.Bus.Student
