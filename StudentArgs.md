@@ -2,7 +2,8 @@
 Namespace: StumpLugApp.Data  
 Assembly: STARS.exe
 
----
+---  
+Represents the Student data retrieved from file
 ##Inheritance Hierarchy
 System.Object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StumpLugApp.Data.StudentArgs
