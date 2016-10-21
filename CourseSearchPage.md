@@ -1,3 +1,7 @@
+**Quick Navigation**  
+[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [CourseSearchPage](CourseSearchPage)
+
+---
 Represents Course Search  
 Namespace:StumpLugApp.UI  
 Assembly:STARS.exe
