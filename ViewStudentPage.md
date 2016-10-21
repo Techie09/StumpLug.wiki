@@ -1,3 +1,7 @@
+**Quick Navigation**  
+[Home](home) >> [Developer Manual](Developer-Manual) >> [User Interface](User-Interface-Layer) >> [ViewStudentPage](ViewStudentPage)
+
+---
 Represents a detailed view of a student  
 Namespace: StumpLugApp.UI  
 Assembly: STARS.exe
